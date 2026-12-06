@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://dstudio.com.ua/img/logo-512.png" width="96" alt="DStudio">
+  <img src="logo.png" width="96" alt="DStudio">
 </p>
 
 <h1 align="center">DStudio Labs</h1>
