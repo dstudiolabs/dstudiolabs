@@ -76,12 +76,16 @@ Sorts new mail into important, maybe and junk — Gmail, iCloud, Outlook or any 
 <sub>macOS 14+</sub>
 </td>
 <td width="50%" valign="top">
-<h3>Found a bug or have an idea?</h3>
-Open an issue in the app's repository — we read every one. Pull requests are welcome too: each repo builds with
-<code>bin/build.sh</code> and Xcode Command Line Tools, no Xcode project needed.
+<a href="https://github.com/dstudiolabs/ds-winportsoft"><img src="https://raw.githubusercontent.com/dstudiolabs/ds-winportsoft/main/docs/social-preview.png" alt="DS WinPortSoft"></a>
+<h3><a href="https://github.com/dstudiolabs/ds-winportsoft">DS WinPortSoft</a></h3>
+Windows games on your Mac: Steam or any installer, a library with cover art, D3DMetal / DXMT / DXVK, separate bottles. Built on Wine and Sikarugir.<br>
+<sub>macOS 14.6+</sub>
 </td>
 </tr>
 </table>
+
+**Found a bug or have an idea?** Open an issue in the app's repository — we read every one. Pull requests are welcome too:
+each repo builds with `bin/build.sh` and Xcode Command Line Tools, no Xcode project needed.
 
 ### Who we are
 
